@@ -1,0 +1,1 @@
+pip install pystray pillow comtypes pycaw
